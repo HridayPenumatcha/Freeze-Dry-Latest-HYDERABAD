@@ -1,0 +1,8 @@
+streamlit>=1.36
+pandas>=2.1
+numpy>=1.26
+scikit-learn>=1.4
+scipy>=1.11
+plotly>=5.20
+mlxtend>=0.23
+statsmodels>=0.14
